@@ -7,9 +7,9 @@ import ru.practicum.ewm.stats.analyzer.handler.SimilarityHandler;
 import ru.practicum.ewm.stats.analyzer.handler.ActionHandler;
 
 @SpringBootApplication
-public class InsightServiceApp {
+public class AnalyzerApp {
     public static void main(String[] args) {
-        ConfigurableApplicationContext ctx = SpringApplication.run(InsightServiceApp.class, args);
+        ConfigurableApplicationContext ctx = SpringApplication.run(AnalyzerApp.class, args);
         Thread similarityThread = new Thread(ctx.getBean(SimilarityHandler.class));
         similarityThread.setName("similarity-handler");
         similarityThread.start();
